@@ -1,0 +1,281 @@
+:root {
+  --desk: #241924;
+  --desk-edge: #151016;
+  --key: #2e2430;
+  --key-line: #6fe5ea;
+  --glow: #66f0ff;
+  --hair: #f6f2f7;
+  --hair-shadow: #e8ddea;
+  --ear: #f7c2d4;
+  --eye: #f39a2c;
+  --skin: #ffe7d6;
+  --bow: #de3c48;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.scene {
+  position: relative;
+  width: 900px;
+  height: 520px;
+}
+
+.avatar {
+  position: absolute;
+  top: 40px;
+  left: 330px;
+  width: 240px;
+  height: 260px;
+  z-index: 3;
+}
+
+.antenna {
+  position: absolute;
+  width: 10px;
+  height: 120px;
+  border: 3px solid #7a5f6e;
+  border-right: none;
+  border-bottom: none;
+  border-radius: 100px 0 0 0;
+  top: -40px;
+  left: 110px;
+  transform: rotate(-18deg);
+}
+
+.bow {
+  position: absolute;
+  width: 80px;
+  height: 60px;
+  background: var(--bow);
+  border-radius: 10px 10px 20px 20px;
+  top: 0;
+  left: 25px;
+  box-shadow: 0 6px 0 #b82a38;
+  transform: rotate(-8deg);
+}
+
+.ear {
+  position: absolute;
+  width: 90px;
+  height: 130px;
+  background: var(--hair);
+  border-radius: 40px 40px 10px 10px;
+  top: 20px;
+}
+
+.ear::after {
+  content: "";
+  position: absolute;
+  inset: 12px 18px 24px 18px;
+  background: var(--ear);
+  border-radius: 30px 30px 8px 8px;
+}
+
+.ear.left {
+  left: 0;
+  transform: rotate(-12deg);
+}
+
+.ear.right {
+  right: 0;
+  transform: rotate(12deg);
+}
+
+.head {
+  position: absolute;
+  top: 50px;
+  left: 20px;
+  width: 200px;
+  height: 180px;
+  background: var(--hair);
+  border-radius: 90px;
+  box-shadow: inset 0 -10px 0 var(--hair-shadow);
+}
+
+.bangs {
+  position: absolute;
+  top: 24px;
+  left: 35px;
+  width: 130px;
+  height: 60px;
+  background: var(--hair);
+  border-radius: 50px;
+  box-shadow: inset 0 -8px 0 var(--hair-shadow);
+}
+
+.face {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  width: 140px;
+  height: 110px;
+  background: var(--skin);
+  border-radius: 60px;
+}
+
+.eye {
+  position: absolute;
+  width: 28px;
+  height: 32px;
+  background: radial-gradient(circle at 50% 30%, #ffe7b1 0%, var(--eye) 60%, #b25c10 100%);
+  border-radius: 50%;
+  top: 30px;
+}
+
+.eye.left {
+  left: 28px;
+}
+
+.eye.right {
+  right: 28px;
+}
+
+.mouth {
+  position: absolute;
+  width: 20px;
+  height: 12px;
+  border-bottom: 3px solid #b47774;
+  border-radius: 0 0 20px 20px;
+  left: 60px;
+  bottom: 30px;
+}
+
+.cheek {
+  position: absolute;
+  width: 22px;
+  height: 14px;
+  background: rgba(255, 165, 165, 0.5);
+  border-radius: 50%;
+  bottom: 40px;
+}
+
+.cheek.left {
+  left: 14px;
+}
+
+.cheek.right {
+  right: 14px;
+}
+
+.arms {
+  position: absolute;
+  bottom: -30px;
+  left: 30px;
+  width: 180px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.arm {
+  width: 70px;
+  height: 60px;
+  background: var(--skin);
+  border-radius: 50px 50px 40px 40px;
+  box-shadow: inset 0 -6px 0 #f2cdbd;
+  transition: transform 0.08s ease-out;
+}
+
+.arm.active {
+  transform: translateY(8px);
+}
+
+.desk {
+  position: absolute;
+  bottom: 40px;
+  left: 120px;
+  width: 660px;
+  height: 200px;
+  background: var(--desk);
+  border-radius: 6px;
+  box-shadow: inset 0 -18px 0 var(--desk-edge), 0 22px 0 rgba(0, 0, 0, 0.1);
+  transform: perspective(600px) rotateX(5deg);
+}
+
+.mouse {
+  position: absolute;
+  top: 40px;
+  left: 90px;
+  width: 80px;
+  height: 110px;
+  border-radius: 50px 50px 60px 60px;
+  border: 2px solid #3c2d3c;
+  background: #1a171d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mouse-light {
+  width: 26px;
+  height: 26px;
+  border: 2px solid var(--glow);
+  border-radius: 50%;
+  box-shadow: 0 0 20px var(--glow);
+}
+
+.mouse.active {
+  box-shadow: 0 0 20px var(--glow);
+}
+
+.keyboard {
+  position: absolute;
+  top: 60px;
+  left: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.key {
+  width: 38px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--key-line);
+  background: var(--key);
+  color: var(--key-line);
+  font-size: 12px;
+  text-transform: uppercase;
+  box-shadow: 0 0 8px rgba(111, 229, 234, 0.2);
+  transition: transform 0.05s ease-out, box-shadow 0.05s ease-out;
+}
+
+.key.wide {
+  width: 180px;
+}
+
+.key.active {
+  box-shadow: 0 0 18px var(--glow);
+  transform: translateY(4px);
+}
+
+@media (max-width: 900px) {
+  .scene {
+    transform: scale(0.85);
+  }
+}
+
+@media (max-width: 720px) {
+  .scene {
+    transform: scale(0.7);
+  }
+}
