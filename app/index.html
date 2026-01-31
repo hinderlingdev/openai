@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avatar Input Desk</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="scene">
+      <section class="avatar" aria-label="Avatar">
+        <div class="antenna"></div>
+        <div class="bow"></div>
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+        <div class="head">
+          <div class="bangs"></div>
+          <div class="face">
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="mouth"></div>
+            <div class="cheek left"></div>
+            <div class="cheek right"></div>
+          </div>
+        </div>
+        <div class="arms">
+          <div class="arm left" id="arm-left"></div>
+          <div class="arm right" id="arm-right"></div>
+        </div>
+      </section>
+
+      <section class="desk" aria-label="Desktop">
+        <div class="mouse" id="mouse">
+          <div class="mouse-light"></div>
+        </div>
+        <div class="keyboard" id="keyboard">
+          <div class="row">
+            <button class="key" data-code="KeyQ">Q</button>
+            <button class="key" data-code="KeyW">W</button>
+            <button class="key" data-code="KeyE">E</button>
+            <button class="key" data-code="KeyR">R</button>
+            <button class="key" data-code="KeyT">T</button>
+            <button class="key" data-code="KeyY">Y</button>
+            <button class="key" data-code="KeyU">U</button>
+            <button class="key" data-code="KeyI">I</button>
+            <button class="key" data-code="KeyO">O</button>
+            <button class="key" data-code="KeyP">P</button>
+          </div>
+          <div class="row">
+            <button class="key" data-code="KeyA">A</button>
+            <button class="key" data-code="KeyS">S</button>
+            <button class="key" data-code="KeyD">D</button>
+            <button class="key" data-code="KeyF">F</button>
+            <button class="key" data-code="KeyG">G</button>
+            <button class="key" data-code="KeyH">H</button>
+            <button class="key" data-code="KeyJ">J</button>
+            <button class="key" data-code="KeyK">K</button>
+            <button class="key" data-code="KeyL">L</button>
+          </div>
+          <div class="row">
+            <button class="key" data-code="KeyZ">Z</button>
+            <button class="key" data-code="KeyX">X</button>
+            <button class="key" data-code="KeyC">C</button>
+            <button class="key" data-code="KeyV">V</button>
+            <button class="key" data-code="KeyB">B</button>
+            <button class="key" data-code="KeyN">N</button>
+            <button class="key" data-code="KeyM">M</button>
+          </div>
+          <div class="row">
+            <button class="key wide" data-code="Space">Space</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
